@@ -9,7 +9,7 @@
 
 	let navs = {
 		navbar: [
-			{ label: 'Mail', icon: GmailSvg, href: 'mailto:chandan.chengalvala@gmail.com' },
+			{ label: 'Mail', icon: GmailSvg, href: 'mailto:chandanc@uw.edu' },
 			{ label: 'Github', icon: GithubSvg, href: 'https://github.com/TechnoTalksDev' },
 			{
 				label: 'LinkedInSvg',

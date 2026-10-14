@@ -6,13 +6,13 @@
 </script>
 
 <div
-	class="card variant-glass-surface flex flex-col p-4 sm:p-6 w-fit max-w-[98vw] overflow-x-auto overflow-y-hidden h-fit row-start-2"
+	class="card variant-glass-surface flex flex-col p-4 sm:p-6 w-fit max-w-[98vw] overflow-x-auto h-fit row-start-2"
 	style="grid-column: 1 / 2;"
 >
 	<div class="flex flex-row flex-wrap gap-6 justify-center w-fit max-w-[56rem]">
 		{#each experiences as experience, index}
 			<div
-				class="card p-4 relative flex flex-row items-center w-[25rem] max-w-[85vw] max-h-[15rem]"
+				class="card p-4 relative flex flex-row items-center w-[25rem] max-w-[85vw] h-fit"
 				style="background-color: transparent;"
 			>
 				<!-- 
@@ -49,7 +49,7 @@
 							{/each}
 						</div>
 					</div>
-
+<!-- 
 					<div class="flex flex-row">
 						<h4 class="text-lg font-semibold gradient-heading animate-gradient">
 							{experience.company}
@@ -60,7 +60,15 @@
 						<h3 class="text-lg font-semibold text-gray-900 dark:text-white">
 							{experience.position}
 						</h3>
-					</div>
+					</div> -->
+
+					
+					<h3 class="text-lg font-semibold text-gray-900 dark:text-white">
+							{experience.position}
+					</h3>
+					<h4 class="text-lg font-semibold gradient-heading animate-gradient">
+							{experience.company}
+					</h4>
 
 					<p class="text-base font-normal">
 						{@html experience.blurb}

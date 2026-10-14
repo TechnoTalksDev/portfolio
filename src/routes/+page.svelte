@@ -254,7 +254,7 @@
 			img: '/projects/simeo/simeo_full.png',
 			showcaseImgs: [],
 			tagline:
-				'Top 5 @ National FBLA Conference  <br/>1st @ Washington State FBLA Conference<br/>500+ active users',
+				'Top 5 @ National FBLA Conference  <br/>1st @ Washington State FBLA Conference<br/>2000+ active users',
 			shortDescription:
 				'The most powerful and intuitive grade calculator for StudentVue students with live editing, visual breakdowns, weighted GPA tracking, and AI-powered study insights.',
 			longDescription:
@@ -458,6 +458,31 @@
 		// 	skills: [4, 7, 8]
 		// },
 		{
+			date: 'September 2026 - Present',
+			company: 'UW Formula Motorsports (Formula SAE)',
+			position: 'Driverless Software Team Member',
+			blurb:
+				'Developing the T38 driverless car velocity estimator on an <strong>STM32-based VCU running RTOS</strong>, targeting <strong>250 Hz</strong> to support torque vectoring, LiDAR deskew, SLAM, planning, and controls. The stack includes <strong>C++, STM32, RTOS, CAN, UART, and ROS2</strong>.<br/><br/>Designing an <strong>Extended Kalman filter</strong> that fuses IMU, wheel encoder, ground-speed, and steering data over CAN/UART, with chi-squared outlier rejection for inconsistent sensor measurements. Building a vehicle dynamics process model with <strong>LuGre tire friction and wheel slip detection</strong> to improve process and measurement models under slip.',
+			skills: [3, 4, 7]
+		},
+		{
+			date: 'June 2024 - August 2024',
+			company: 'Quadrant Technologies',
+			position: 'Software Engineering Intern',
+			blurb:
+				'Automated Azure DevOps deployments with YAML, reducing virtual machine, Docker, and database setup from <strong>1 hour to 10 minutes</strong> for tools serving <strong>150+ employees</strong>. Set up the repository and backend for RedListVote, a full-stack app with time-based endangered-animal leaderboards and collectible cards supporting conservation donations, providing the foundation for a six-person team. The stack included <strong>Azure DevOps, Docker, React, Svelte, SQLite, and YAML</strong>.<br/><br/>Led the team through a two-week hackathon as <strong>SCRUM Master</strong>, assigning work by individual strengths, holding daily check-ins, clearing cross-stack blockers, and coordinating the report and pitch deck for a company pitch leveraging cloud and AI technologies. Placed <strong>3rd of 11 collegiate teams</strong> among 80 participants as one of about 10 high schoolers, then pitched to three executives.',
+			skills: [0, 6, 7, 11]
+		},
+
+		{
+			date: 'August 2025 - January 2026',
+			company: 'Steamoji Robotics',
+			position: 'Website Developer',
+			blurb:
+				'Built and deployed the first website on Vercel as a central hub replacing scattered schedules, rosters, and awards for this <strong>student-created, student-led robotics organization</strong>. Built with <strong>SvelteKit and TypeScript</strong>, it integrates the VEX Robot Events API to provide live competition schedules, locations, and awards across every team.<br/><br/>Instructors, mentors, and staff share the site with <strong>50+ parents and 100+ students</strong>. It serves as the organization\'s <strong>primary communication center</strong>, supporting communication and community growth.',
+			skills: [0, 1, 8]
+		},
+				{
 			date: 'August 2023 - 2026',
 			company: '10A & 1523W',
 			position: 'Lead Developer',
@@ -466,37 +491,21 @@
 			skills: [4, 7, 8]
 		},
 		{
-			date: 'July - August 2024',
-			company: 'Quadrant Technologies',
-			position: 'Intern',
-			blurb:
-				'Led interns as <strong>SCRUM Master</strong> to build a data-driven application for a company pitch, leveraging modern cloud and AI technologies.<br/><br/>Competed with <strong>11+ collegiate teams</strong> as a high school intern and placed <strong>Top 3</strong> in the final pitch competition to top-level executives.',
-			skills: [0, 6, 7, 9]
-		},
-		{
 			date: 'August 2024 - 2026',
 			company: 'SAHF',
 			position: 'CTO',
 			blurb:
 				'Oversee <strong>technology strategy</strong> and build conversion-driven web solutions.<br/><br/>Implement <strong>SEO-focused blogs and interactive tools</strong> to improve growth and engagement.',
 			skills: [0, 6, 9]
-		},
-		{
-			date: 'Oct. 2024 - 2024',
-			company: 'NC FBLA',
-			position: 'Tech Committee',
-			blurb:
-				"Maintain <strong>NC FBLA's technology initiatives</strong> and develop mobile solutions.<br/><br/>Build digital tools for local business partners to support chapter and community impact.",
-			skills: [10]
-		},
-		{
-			date: 'August 2025 - 2026',
-			company: 'STEAMOJI ROBOTICS',
-			position: 'Public Relations',
-			blurb:
-				'A <strong>student-created, student-led robotics organization</strong> focused on communication and community growth.<br/><br/>Created the website to inform parents and students with live event and award data, now used as the <strong>primary communication center</strong> for the organization.',
-			skills: [0, 1, 8]
 		}
+		// {
+		// 	date: 'Oct. 2024 - 2024',
+		// 	company: 'NC FBLA',
+		// 	position: 'Tech Committee',
+		// 	blurb:
+		// 		"Maintain <strong>NC FBLA's technology initiatives</strong> and develop mobile solutions.<br/><br/>Build digital tools for local business partners to support chapter and community impact.",
+		// 	skills: [10]
+		// },
 	];
 
 	const featuredProject = {

@@ -6,7 +6,7 @@
 		<span class="h1 text-left text-6xl gradient-heading animate-gradient">Chandan</span>
 
 		<div class="flex flex-row fill-white justify-between items-center mt-4 px-1">
-			<a href="mailto:chandan.chengalvala@gmail.com" target="_blank">
+			<a href="mailto:chandanc@uw.edu" target="_blank">
 				<svg
 					class="w-[2rem] fill-white"
 					role="img"
@@ -41,7 +41,7 @@
 	<div class="inline my-8 h-[4px] rounded-xl gradient-bar animate-gradient" />
 	<div class="text-left">
 		<p class="h5 font-medium">
-			Entering university from 📍Washington. Building everything — from
+			Studying <strong>CS @ University of Washington</strong> Seattle. Building everything — from
 			<strong>quick ideas to scaled apps</strong>
 			serving <strong>thousands of users</strong>. Full-stack developer across web, mobile, 🤖
 			robotics, and APIs.
