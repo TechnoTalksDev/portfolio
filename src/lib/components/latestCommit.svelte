@@ -1,7 +1,5 @@
 <script>
 	import { onMount } from 'svelte';
-	import 'ldrs/mirage';
-	import 'ldrs/hourglass';
 
 	let commits = [];
 
@@ -28,6 +26,9 @@
 	}
 
 	onMount(() => {
+		// ldrs defines custom elements and needs HTMLElement, so load it client-side only
+		import('ldrs/mirage');
+		import('ldrs/hourglass');
 		fetch('https://api.github.com/users/technotalksdev/events/public')
 			.then((response) => response.json())
 			.then((data) => {

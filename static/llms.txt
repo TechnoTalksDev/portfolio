@@ -1,0 +1,39 @@
+# Chandan Chengalvala
+
+> Chandan Chengalvala (full name Murali Sri Chandan Chengalvala; online handle TechnoTalksDev) is a computer science student at the University of Washington (Seattle) and a full-stack developer who builds web, mobile, robotics, and API products, from quick ideas to apps serving thousands of users.
+
+Canonical site: https://www.chandanc.me/
+This is a personal portfolio. Information below comes directly from the site.
+
+## Profiles
+- [Portfolio](https://www.chandanc.me/): projects, experience, contact
+- [GitHub](https://github.com/TechnoTalksDev)
+- [LinkedIn](https://www.linkedin.com/in/murali-sri-chandan-chengalvala-a31501288/)
+- [Studio (photography and video)](https://www.chandanc.me/studio)
+- Email: chandanc@uw.edu
+
+## Experience
+- UW Formula Motorsports (Formula SAE), Driverless Software Team Member, September 2026 - present: velocity estimator for the T38 driverless car on an STM32-based VCU running RTOS (250 Hz target); Extended Kalman filter fusing IMU, wheel encoder, ground-speed and steering data over CAN/UART; C++, STM32, RTOS, CAN, UART, ROS2.
+- Steamoji Robotics, Website Developer, August 2025 - January 2026: built the organization's website with SvelteKit and TypeScript on Vercel, using the VEX Robot Events API for live schedules and awards; shared with 50+ parents and 100+ students.
+- 10A & 1523W (Exothermic Alpha, VEX Robotics), Lead Developer, August 2023 - 2026: motion algorithms, autonomous routines, localization, and an award-winning custom telemetry system.
+- SAHF (South Asian Heart Foundation), CTO, August 2024 - 2026: technology strategy, conversion-driven web solutions, SEO-focused blogs and interactive tools.
+- Quadrant Technologies, Software Engineering Intern, June - August 2024: automated Azure DevOps deployments (1 hour to 10 minutes) for tools serving 150+ employees; SCRUM Master of a hackathon team that placed 3rd of 11 collegiate teams.
+- Also: NC FBLA Tech Committee.
+
+## Projects
+- [Zapp](https://zapp.chandanc.me/): party game app on the iOS App Store with three games on one pass-around phone.
+- [Simeo](https://www.simeo.app/): grade calculator for StudentVue students; 2000+ active users; Top 5 at National FBLA, 1st at Washington State FBLA. No longer operational. [Source](https://github.com/TechnoTalksDev/Simeo)
+- [Crusyn](https://crusyn.app): real-world driving game; 300+ TestFlight signups within 2 weeks.
+- [PROS Telemetry](https://github.com/TechnoTalksDev/pros-telemetry): real-time VEX V5 telemetry (C++ library, Python, SQLite, Grafana); Innovate Award at Washington State Regionals 2025, Think Award 2026.
+- [Steamoji Robotics site](https://www.steamojibelredrobotics.org/): student-led VEX organization hub with live event data.
+- [trckr](https://trckr-beige.vercel.app): habit-tracking PWA with GitHub-style graphs. [Source](https://github.com/TechnoTalksDev/trckr)
+- [Liquid Glass](https://glass.chandanc.me/): iOS 26 liquid glass media player recreation with live Spotify data. [Source](https://github.com/TechnoTalksDev/liquid-glass)
+- [ThePiSchool](https://thepischools.com/): freelance SvelteKit site for a tutoring service.
+- [buildpublic](https://www.buildpublic.app/): SvelteKit "build in public" dashboard demo. [Source](https://github.com/TechnoTalksDev/buildpublic)
+- [Flow](https://flow.technotalks.net/): gamified productivity app. [Source](https://github.com/TechnoTalksDev/flow)
+- [Rider-MC](https://github.com/TechnoTalksDev/Rider-MC): Minecraft plugin to ride any mob; 1000+ downloads on SpigotMC.
+- [Reko](https://github.com/TechnoTalksDev/Reko): Python Discord bot for Minecraft server monitoring.
+- [filecord](https://github.com/TechnoTalksDev/filecord): video converter for Discord's 10MB limit (FastAPI + FFmpeg).
+
+## Skills
+SvelteKit, TypeScript, Python, C++, Kotlin, Flutter, React, MongoDB, Supabase, Firebase, PocketBase, Redis, Azure, Docker, n8n, VEX robotics, ROS2, iOS App Store publishing.

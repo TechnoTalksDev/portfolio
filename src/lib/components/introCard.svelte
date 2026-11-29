@@ -1,9 +1,9 @@
 <div class="card variant-glass-surface flex flex-col p-8 w-[25rem] max-w-[98vw]">
 	<div class="flex flex-col justify-between text-left">
-		<h2 class="h2">
+		<p class="h2">
 			Hey I'm <span class="wave">👋</span><br />
-		</h2>
-		<span class="h1 text-left text-6xl gradient-heading animate-gradient">Chandan</span>
+		</p>
+		<h1 class="h1 text-left text-6xl gradient-heading animate-gradient">Chandan</h1>
 
 		<div class="flex flex-row fill-white justify-between items-center mt-4 px-1">
 			<a href="mailto:chandanc@uw.edu" target="_blank">
@@ -38,7 +38,7 @@
 			</a>
 		</div>
 	</div>
-	<div class="inline my-8 h-[4px] rounded-xl gradient-bar animate-gradient" />
+	<div class="inline my-8 h-[4px] rounded-xl gradient-bar animate-gradient"></div>
 	<div class="text-left">
 		<p class="h5 font-medium">
 			Studying <strong>CS @ University of Washington</strong> Seattle. Building everything — from

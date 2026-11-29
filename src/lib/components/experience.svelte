@@ -34,7 +34,7 @@
 			{/if}
 		{/each}
 	</div>
-	<div class="inline my-8 h-[4px] rounded-xl gradient-bar animate-gradient" />
+	<div class="inline my-8 h-[4px] rounded-xl gradient-bar animate-gradient"></div>
 
 	<div class="grid grid-flow-col gap-20 justify-items-center ml-[6rem] w-fit">
 		{#each experiences as experience, index}

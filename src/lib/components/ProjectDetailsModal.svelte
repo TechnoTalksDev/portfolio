@@ -68,7 +68,12 @@
 			<X class="w-8 h-8 fill-primary-400 stroke-primary-400" />
 		</button>
 
-		<a href={project.link ?? project.github} target="_blank">
+		<a
+			href={project.link ?? project.github}
+			target="_blank"
+			rel="noopener noreferrer"
+			aria-label={`Open ${project.name}`}
+		>
 			<div
 				class="w-full h-[50vh] project-hero bg-cover bg-center rounded-xl"
 				style="background-image: url('{project.img}');"

@@ -11,23 +11,34 @@
 
 	import { initializeStores, Toast } from '@skeletonlabs/skeleton';
 	import Unami from '$lib/components/unami.svelte';
+	import Seo from '$lib/components/Seo.svelte';
 	import { currentSection } from '$lib/stores/sectionStore';
 
 	import { page } from '$app/state';
 
 	let currentPath = $derived(page.url.pathname);
 
-	$inspect(currentPath);
+	let { children } = $props();
 
 	initializeStores();
 </script>
 
+{#if currentPath === '/studio' || currentPath === '/studio/'}
+	<Seo
+		title="Studio | Chandan Chengalvala"
+		description="Photography and video by Chandan Chengalvala: mountains, cars, sailboats, and sunsets."
+		path="/studio"
+	/>
+{:else}
+	<Seo path="/" />
+{/if}
 <Unami />
 <Toast position="br" padding="p-3" />
 <!-- App Shell -->
 <AppShell>
 	{#if currentPath === '/'}
-		<div
+		<nav
+			aria-label="Primary"
 			class="absolute left-0 right-0 mt-0 ml-auto mr-auto flex flex-col items-center z-[2] w-fit"
 		>
 			<Dock
@@ -133,10 +144,10 @@
 				contact
 			</a>
 		</div> -->
-		</div>
+		</nav>
 	{/if}
 	<!-- Page Route Content -->
-	<slot />
+	{@render children()}
 </AppShell>
 
 <style>

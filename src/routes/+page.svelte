@@ -542,7 +542,7 @@
 </div>
 -->
 
-<div class="h-[100vh] w-[100vw] backdrop-blur-3xl overflow-x-hidden scroll-smooth">
+<main class="h-[100vh] w-[100vw] backdrop-blur-3xl overflow-x-hidden scroll-smooth">
 	<div
 		id="hey"
 		class="container h-[100vh] mx-auto flex flex-col justify-center items-center z-[1] overflow-x-hidden"
@@ -704,7 +704,7 @@
 		</div>
 	</div>
 	-->
-</div>
+</main>
 
 <!--
 	.glow {

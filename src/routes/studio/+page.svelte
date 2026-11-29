@@ -5,7 +5,7 @@
 	import { blur } from 'svelte/transition';
 
 	// load enhanced-processed images via Vite so `@sveltejs/enhanced-img` can optimize them
-	const photoModules = import.meta.glob('/static/photos/*.{jpg,jpeg,png,webp,WebP,JPG,JPEG,PNG}', {
+	const photoModules = import.meta.glob('/src/photos/*.{jpg,jpeg,png,webp,WebP,JPG,JPEG,PNG}', {
 		eager: true,
 		query: { enhanced: true }
 	});
@@ -13,9 +13,9 @@
 	function resolveImage(path: string) {
 		const candidates = [
 			path,
-			'/static' + path,
+			'/src' + path,
 			path.replace(/^\//, ''),
-			'/static/' + path.replace(/^\//, '')
+			'/src/' + path.replace(/^\//, '')
 		];
 		for (const key of candidates) {
 			const mod = (photoModules as Record<string, any>)[key];
@@ -99,7 +99,7 @@
 		img: resolveImage(p.img as string)
 	}));
 
-	const videoModules = import.meta.glob('/static/videos/thumbnails/*.{png,jpg,jpeg,webp,WebP}', {
+	const videoModules = import.meta.glob('/src/videos/thumbnails/*.{png,jpg,jpeg,webp,WebP}', {
 		eager: true,
 		query: { enhanced: true }
 	});
@@ -107,9 +107,9 @@
 	function resolveVideoImage(path: string) {
 		const candidates = [
 			path,
-			'/static' + path,
+			'/src' + path,
 			path.replace(/^\//, ''),
-			'/static/' + path.replace(/^\//, '')
+			'/src/' + path.replace(/^\//, '')
 		];
 		for (const key of candidates) {
 			const mod = (videoModules as Record<string, any>)[key];
